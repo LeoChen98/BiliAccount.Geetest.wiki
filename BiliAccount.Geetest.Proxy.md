@@ -19,6 +19,13 @@ Port|int|代理端口
 [OnRequest](#OnRequest)|Task|处理请求过程
 [OnResponse](#OnResponse)|Task|处理返回过程
 
+## 构造函数
+### Proxy()
+#### 原型
+```C#
+private Proxy()
+```
+
 ## 公开方法
 ### Run
 #### 原型
